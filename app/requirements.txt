@@ -1,0 +1,8 @@
+telebot
+coloredlogs
+pyTelegramBotAPI
+python-dotenv
+pymongo
+sshtunnel
+openpyxl>=3.1,<4
+tzdata
